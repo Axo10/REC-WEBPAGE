@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raajdhani College | Student Login</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <div class="login-wrap">
+
+    <div class="login-brand">
+      <div class="brand-mark">REC</div>
+      <h1>Raajdhani College</h1>
+
+      <ul class="brand-facts">
+        <li><span>6</span>Departments</li>
+        <li><span>3,200</span>Students</li>
+        <li><span>77</span>Years</li>
+      </ul>
+    </div>
+
+    <div class="login-card">
+      <h2>Sign in</h2>
+      <p class="login-sub">Use your student or staff credentials to continue.</p>
+
+      <form id="loginForm" novalidate>
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="e.g. admin" autocomplete="username">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" autocomplete="current-password">
+
+        <p id="errorMsg" class="error-msg" hidden>Incorrect username or password.</p>
+
+        <button type="submit">Sign in</button>
+      </form>
+
+      <p class="hint">Demo credentials &mdash; username: <code>admin</code>, password: <code>admin123</code></p>
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
